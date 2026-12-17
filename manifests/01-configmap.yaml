@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: core-lab
+data:
+  APP_ENV: "lab"
+  LOG_LEVEL: "info"
+  GREETING: "Hello from core-lab ConfigMap"
